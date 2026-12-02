@@ -1,0 +1,46 @@
+{
+  "id": "prior-year-return-document-check",
+  "name": "Prior-year return document check",
+  "kind": "workflow-template",
+  "version": "0.1.0",
+  "summary": "Each tax season, the preparer, or the business owner preparing their own return, sets last year's return against the documents that have arrived: what is still missing by payer, what is new, what changed form, and a drafted request held for approval. It gives no tax advice and files nothing.",
+  "directory": "https://fullypowered.ai/workflows/prior-year-return-document-check/",
+  "primary_function": "functions/finance-and-accounting",
+  "functions": [
+    "functions/finance-and-accounting"
+  ],
+  "industries": [
+    "industries/professional-services",
+    "industries/real-estate",
+    "industries/local-and-consumer-services"
+  ],
+  "situations": [
+    "situations/established-businesses",
+    "situations/growth-and-scaling"
+  ],
+  "related": [
+    "client-document-request-tracker",
+    "year-end-tax-packet-for-the-accountant",
+    "sales-tax-return-reconciliation"
+  ],
+  "evidence": {
+    "written_by": "FullyPowered AI",
+    "source_and_rights_reviewed": true,
+    "editorially_reviewed": "2026-12-01",
+    "package_format_valid": true,
+    "tested_environments": [],
+    "tried_on_example": [
+      {
+        "product": "Claude",
+        "date": "2026-12-01",
+        "record": "public/trial.md"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "kind": "own",
+      "title": "FullyPowered AI's own account of setting last year's business tax return, as the return preparation software exports or prints it, against the season's documents to find what is missing, new or changed. No third-party text."
+    }
+  ]
+}
