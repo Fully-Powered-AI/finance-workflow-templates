@@ -52,14 +52,6 @@
       "directory": "https://fullypowered.ai/workflows/creator-commission-statement/"
     },
     {
-      "id": "forecast-accuracy-review",
-      "name": "Forecast accuracy review",
-      "version": "0.1.0",
-      "summary": "At each period close, the person who owns the forecast sees how last period's forecast, exported from the planning or cash flow tool, compared with what happened: misses by line and period, lines always high or always low, and the assumptions recorded against the largest misses. It makes no forecast of its own.",
-      "path": "forecast-accuracy-review/",
-      "directory": "https://fullypowered.ai/workflows/forecast-accuracy-review/"
-    },
-    {
       "id": "investor-update",
       "name": "Investor update",
       "version": "0.1.0",
