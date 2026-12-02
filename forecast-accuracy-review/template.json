@@ -1,0 +1,48 @@
+{
+  "id": "forecast-accuracy-review",
+  "name": "Forecast accuracy review",
+  "kind": "workflow-template",
+  "version": "0.1.0",
+  "summary": "At each period close, the person who owns the forecast sees how last period's forecast, exported from the planning or cash flow tool, compared with what happened: misses by line and period, lines always high or always low, and the assumptions recorded against the largest misses. It makes no forecast of its own.",
+  "directory": "https://fullypowered.ai/workflows/forecast-accuracy-review/",
+  "primary_function": "functions/finance-and-accounting",
+  "functions": [
+    "functions/finance-and-accounting",
+    "functions/analytics-and-reporting"
+  ],
+  "industries": [
+    "industries/professional-services",
+    "industries/manufacturing",
+    "industries/construction",
+    "industries/ecommerce-and-retail"
+  ],
+  "situations": [
+    "situations/growth-and-scaling",
+    "situations/private-equity-and-portfolios"
+  ],
+  "related": [
+    "budget-versus-actual-variance-commentary",
+    "thirteen-week-cash-flow-forecast",
+    "annual-operating-budget"
+  ],
+  "evidence": {
+    "written_by": "FullyPowered AI",
+    "source_and_rights_reviewed": true,
+    "editorially_reviewed": "2026-12-01",
+    "package_format_valid": true,
+    "tested_environments": [],
+    "tried_on_example": [
+      {
+        "product": "Claude",
+        "date": "2026-12-01",
+        "record": "public/trial.md"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "kind": "own",
+      "title": "FullyPowered AI's own account of comparing saved forecast versions with actuals, line by line and period by period, at each period close. No third-party text."
+    }
+  ]
+}
