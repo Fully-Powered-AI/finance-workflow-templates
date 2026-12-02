@@ -124,6 +124,14 @@
       "directory": "https://fullypowered.ai/workflows/receivables-exception-review/"
     },
     {
+      "id": "sales-tax-return-reconciliation",
+      "name": "Sales tax return reconciliation",
+      "version": "0.1.0",
+      "summary": "Before a period's sales and use tax returns are filed, the bookkeeper or tax preparer gets the tax system's liability report tied to the ledger and the sales register, jurisdiction by jurisdiction, with every difference and every exempt sale lacking a certificate on file listed. It computes no tax and files nothing.",
+      "path": "sales-tax-return-reconciliation/",
+      "directory": "https://fullypowered.ai/workflows/sales-tax-return-reconciliation/"
+    },
+    {
       "id": "spreadsheet-check-before-sharing",
       "name": "Spreadsheet check before sharing",
       "version": "0.1.0",

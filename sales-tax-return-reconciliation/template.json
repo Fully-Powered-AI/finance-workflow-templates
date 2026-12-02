@@ -1,0 +1,47 @@
+{
+  "id": "sales-tax-return-reconciliation",
+  "name": "Sales tax return reconciliation",
+  "kind": "workflow-template",
+  "version": "0.1.0",
+  "summary": "Before a period's sales and use tax returns are filed, the bookkeeper or tax preparer gets the tax system's liability report tied to the ledger and the sales register, jurisdiction by jurisdiction, with every difference and every exempt sale lacking a certificate on file listed. It computes no tax and files nothing.",
+  "directory": "https://fullypowered.ai/workflows/sales-tax-return-reconciliation/",
+  "primary_function": "functions/finance-and-accounting",
+  "functions": [
+    "functions/finance-and-accounting"
+  ],
+  "industries": [
+    "industries/ecommerce-and-retail",
+    "industries/logistics-and-trade",
+    "industries/manufacturing",
+    "industries/consumer-brands"
+  ],
+  "situations": [
+    "situations/growth-and-scaling",
+    "situations/established-businesses"
+  ],
+  "related": [
+    "payroll-register-to-ledger-reconciliation",
+    "client-schedule-to-ledger-reconciliation",
+    "year-end-tax-packet-for-the-accountant"
+  ],
+  "evidence": {
+    "written_by": "FullyPowered AI",
+    "source_and_rights_reviewed": true,
+    "editorially_reviewed": "2026-12-01",
+    "package_format_valid": true,
+    "tested_environments": [],
+    "tried_on_example": [
+      {
+        "product": "Claude",
+        "date": "2026-12-01",
+        "record": "public/trial.md"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "kind": "own",
+      "title": "FullyPowered AI's own account of tying a sales and use tax liability report to the ledger and the sales register, jurisdiction by jurisdiction, before the returns are filed. No third-party text."
+    }
+  ]
+}
